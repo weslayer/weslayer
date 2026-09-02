@@ -1,8 +1,6 @@
-## Learning about new technologies :D
+Devops engineer
 
-Studying Software Engineering at SJSU
-
-### stuff i think are cool:
+prev @ nvidia & tesla
 
 [![My Skills](https://skillicons.dev/icons?i=py,docker,fastapi,grafana,prometheus,aws,gcp,kubernetes,terraform,nginx,bash,go,kafka,cloudflare)](https://skillicons.dev)
 
