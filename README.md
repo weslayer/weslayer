@@ -1,6 +1,4 @@
-Devops engineer
-
-prev @ nvidia & tesla
+distributed systems @ tesla
 
 [![My Skills](https://skillicons.dev/icons?i=py,docker,fastapi,grafana,prometheus,aws,gcp,kubernetes,terraform,nginx,bash,go,kafka,cloudflare)](https://skillicons.dev)
 
