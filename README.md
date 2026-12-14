@@ -1,7 +1,4 @@
 distributed systems @ tesla
-
-[![My Skills](https://skillicons.dev/icons?i=py,docker,fastapi,grafana,prometheus,aws,gcp,kubernetes,terraform,nginx,bash,go,kafka,cloudflare)](https://skillicons.dev)
-
 <!--
 **weslayer/weslayer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
